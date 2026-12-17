@@ -6,7 +6,7 @@ My work on **VIRAASAT**, a multi-hop question-answering benchmark for Indian cul
 
 ## My role
 
-**Research Data Annotator and model-evaluation contributor** on the VIRAASAT benchmark. I built the cultural-artifact and question data, and wrote the Python code to run and evaluate language models on it. The paper credits the annotation team as a group; I am not a listed author.
+**Research Data Annotator and model-evaluation contributor** on the VIRAASAT benchmark, one of 13 student annotators. I built the cultural-artifact and question data, and wrote the Python code to run and evaluate language models on it. The paper credits the annotation team as a group; I am not a listed author.
 
 ## What I did
 
