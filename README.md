@@ -6,13 +6,13 @@ My work on **VIRAASAT**, a multi-hop question-answering benchmark for Indian cul
 
 ## My role
 
-**Data annotator** — one of the 13 student annotators on the benchmark. The paper credits the annotators as a group (it does not list them by name), and I am not an author of it.
+**Research Data Annotator and model-evaluation contributor** on the VIRAASAT benchmark. I built the cultural-artifact and question data, and wrote the Python code to run and evaluate language models on it. The paper credits the annotation team as a group; I am not a listed author.
 
 ## What I did
 
 **1. Annotation**
 - Curated cultural artifacts and wrote and checked multi-hop questions, covering **28 states, 8 Union Territories and 13 cultural attributes** (history, festivals, cuisine and others).
-- Worked with a team of annotators; the paper reports inter-annotator agreement of **Cohen's κ = 0.92**.
+- Annotation quality was measured at **Cohen's κ = 0.92** (inter-annotator agreement, as reported in the paper).
 
 **2. Running models on the dataset** (`3_Models_for_Submission/`)
 Python and Hugging Face Transformers notebooks that run batches of questions through open models on GPU, with memory clean-up between runs and results saved as they go:
@@ -45,4 +45,4 @@ IITP.ipynb                 early exploration and setup
 Python · pandas · NumPy · PyTorch · Hugging Face Transformers · Jupyter
 
 ## Acknowledgement
-Thanks to Prof. Sriparna Saha and the Drisha Lab team at IIT Patna for the opportunity, and to the VIRAASAT authors and fellow annotators.
+Thanks to Prof. Sriparna Saha and the Drisha Lab team at IIT Patna for the opportunity, and to the VIRAASAT authors and annotation team.
